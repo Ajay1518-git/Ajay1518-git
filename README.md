@@ -125,3 +125,15 @@ I believe in learning by building, improving through practice, and staying consi
 Thanks for visiting my profile! ⭐
 
 **Always learning. Always building. Always improving.**
+
+---
+
+## 📊 GitHub Stats
+
+![Ajay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ajay1518-git&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ajay1518-git&layout=compact&theme=tokyonight)
+
+---
+
+⭐ Thanks for visiting my profile!
