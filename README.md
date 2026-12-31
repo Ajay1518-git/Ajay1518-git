@@ -143,13 +143,25 @@ Always exploring, learning and improving.
 
 ---
 
-## `> contribution_activity`
+## 🐍 GitHub Contributions
 
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ajay1518-git&bg_color=0D1117&color=A78BFA&line=EC4899&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
 </div>
+
+---
+
+## 🐍 GitHub Contributions
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Ajay1518-git/Ajay1518-git/output/github-snake.svg"
+    alt="Snake eating GitHub contributions"
+    width="100%"
+  />
+</p>
 
 ---
 
